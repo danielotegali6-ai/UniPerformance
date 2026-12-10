@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS exam_grades (
+ student_id BIGINT NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+ course_id BIGINT NOT NULL REFERENCES courses(id) ON DELETE CASCADE,
+ score INTEGER NOT NULL CHECK (score BETWEEN 0 AND 100),
+ PRIMARY KEY(student_id, course_id)
+);

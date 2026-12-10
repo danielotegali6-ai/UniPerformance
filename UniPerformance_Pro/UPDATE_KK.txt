@@ -1,0 +1,5 @@
+1. PostgreSQL базасының резервтік көшірмесін жасаңыз.
+2. Бұрынғы uniperformance_db базасында migration.sql, содан кейін upgrade.sql орындаңыз. Бос базаға бұл миграция жеткіліксіз.
+3. backend папкасын IntelliJ-де ашыңыз. Environment variables: DB_PASSWORD, ADMIN_PASSWORD (жаңа аккаунт үшін кемінде 12 таңба), DB_PORT (әдепкі 5433).
+4. Maven clean, spring-boot:run. http://localhost:8080/login.html
+Ескі бағалар 1-семестрге өтеді. GPA бұрынғы жалпы есептеу әдісімен қалады. Ескертулер ресми допуск емес. Java/PostgreSQL интеграциялық тест жүргізілген жоқ.
